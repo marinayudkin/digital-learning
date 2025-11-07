@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base target="_self">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us | Learning Support Hub</title>
+  <meta name="description" content="Learn more about our mission and team." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#4F46E5",
+            secondary: "#10B981",
+            accent: "#F59E0B",
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            heading: ["Montserrat", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap');
+  </style>
+</head>
+<body class="font-sans bg-gray-50">
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center py-4">
+        <div class="flex items-center space-x-2">
+          <i class="fas fa-graduation-cap text-2xl text-primary"></i>
+          <h1 class="text-xl font-heading font-bold text-gray-800">Learning Support Hub</h1>
+        </div>
+        <nav class="hidden md:flex space-x-8">
+
+  <a href="/" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+  <a href="/learning-tools/" class="text-gray-600 hover:text-primary font-medium transition-colors">Learning Tools</a>
+  <a href="/strategies/" class="text-gray-600 hover:text-primary font-medium transition-colors">Strategies</a>
+  <a href="/parent-guides/" class="text-gray-600 hover:text-primary font-medium transition-colors">Parent Guides</a>
+  <a href="/free-resources/" class="text-gray-600 hover:text-primary font-medium transition-colors">Free Resources</a>
+</nav>
+
+
+
+        <button class="md:hidden text-gray-600">
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page content will be injected here -->
+  <main>
+    
+<section class="py-16">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-heading font-bold mb-6">About Us</h2>
+    <p class="text-gray-700 text-lg max-w-3xl">This is the about page content where you share information about your site or team.</p>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <i class="fas fa-graduation-cap text-2xl text-primary"></i>
+            <h3 class="text-xl font-heading font-bold">Learning Support Hub</h3>
+          </div>
+          <p class="text-gray-400">Helping parents and educators support children's unique learning needs since 2023.</p>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-bold text-lg mb-4">Categories</h4>
+          <ul class="space-y-2">
+            <li><a href="/learning-tools/" class="text-gray-400 hover:text-white transition-colors">Learning Tools</a></li>
+            <li><a href="/strategies/" class="text-gray-400 hover:text-white transition-colors">Teaching Strategies</a></li>
+            <li><a href="/parent-guides/" class="text-gray-400 hover:text-white transition-colors">Parent Guides</a></li>
+            <li><a href="/free-resources/" class="text-gray-400 hover:text-white transition-colors">Free Resources</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-bold text-lg mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="/about/" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
+            <li><a href="/contact/" class="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+            <li><a href="/privacy/" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a></li>
+            <li><a href="/affiliate-disclosure/" class="text-gray-400 hover:text-white transition-colors">Affiliate Disclosure</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-bold text-lg mb-4">Connect With Us</h4>
+          <div class="flex space-x-4 mb-4">
+            <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+              <i class="fab fa-pinterest-p"></i>
+            </a>
+            <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+          <p class="text-gray-400">contact@learningsupporthub.com</p>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+        <p>&copy; 2023 Learning Support Hub. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

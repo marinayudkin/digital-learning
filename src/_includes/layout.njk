@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ title | default("Learning Support Hub") }}</title>
+  <meta name="description" content="{{ description | default("Supporting parents and educators with resources for children's learning needs.") }}" />
+
+  <!-- ✅ Tailwind Config FIRST -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#3B82F6',
+            secondary: '#6366F1'
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- ✅ Then Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- ✅ Fonts -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap');
+
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, h4, h5 {
+      font-family: 'Montserrat', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" />
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.84 4.578c0 2.485-1.134 4.719-3 6.063M12 14L5.84 10.578a12.083 12.083 0 00-.84 4.578c0 2.485 1.134 4.719 3 6.063" />
+        </svg>
+        <h1 class="text-2xl font-bold text-primary">Learning Support Hub</h1>
+      </div>
+
+      <nav class="hidden md:flex space-x-8 font-medium">
+        <a href="/" class="hover:text-primary transition">Home</a>
+        <a href="/learning-tools/" class="hover:text-primary transition">Learning Tools</a>
+        <a href="/strategies/" class="hover:text-primary transition">Strategies</a>
+        <a href="/parent-guides/" class="hover:text-primary transition">Parent Guides</a>
+        <a href="/free-resources/" class="hover:text-primary transition">Free Resources</a>
+      </nav>
+
+      <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+      <a href="/" class="block px-6 py-3 border-b border-gray-200 hover:bg-gray-100">Home</a>
+      <a href="/learning-tools/" class="block px-6 py-3 border-b border-gray-200 hover:bg-gray-100">Learning Tools</a>
+      <a href="/strategies/" class="block px-6 py-3 border-b border-gray-200 hover:bg-gray-100">Strategies</a>
+      <a href="/parent-guides/" class="block px-6 py-3 border-b border-gray-200 hover:bg-gray-100">Parent Guides</a>
+      <a href="/free-resources/" class="block px-6 py-3 hover:bg-gray-100">Free Resources</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow container mx-auto px-6 py-10">
+    {{ content | safe }}
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-12 mt-auto">
+    <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <!-- Footer content here -->
+    </div>
+    <div class="mt-10 border-t border-gray-700 pt-6 text-center text-sm text-gray-500">
+      &copy; {{ "now" | date("YYYY") }} Learning Support Hub. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
